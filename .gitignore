@@ -10,7 +10,7 @@ env/
 data/raw/
 *.joblib
 *.pkl
-*.npy
-*.npz
+!data/processed/*.npy
+!data/processed/*.npz
 
 generisanje_slika.py
