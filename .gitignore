@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.venv/
+venv/
+env/
+
+data/raw/
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+generisanje_slika.py
